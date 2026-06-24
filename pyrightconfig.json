@@ -1,0 +1,18 @@
+{
+  "include": ["src"],
+  "exclude": ["**/__pycache__", "**/.venv", "**/build", "**/dist", "**/node_modules", "**/.*"],
+  "pythonVersion": "3.12",
+  "pythonPlatform": "Linux",
+  "typeCheckingMode": "strict",
+  "reportUnusedImports": "error",
+  "reportUnusedVariables": "error",
+  "reportMissingImports": "warning",
+  "reportGeneralTypeIssues": "error",
+  "reportPrivateUsage": "warning",
+  "reportIncompatibleMethodOverride": "error",
+  "reportIncompatibleVariableOverride": "error",
+  "python.analysis.fixAll": [
+    "source.unusedImports",
+    "source.organizeImports",
+  ]
+}
